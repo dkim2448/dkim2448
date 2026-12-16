@@ -1,6 +1,6 @@
 ```bash
 ~ $ whoami
-hi i'm daniel! currently a cs + info systems student @ cu denver
+daniel! currently a cs + info systems student @ cu denver
 
 ~ $ cat stack.txt
 typescript, react, next.js, tailwind, python, c++
